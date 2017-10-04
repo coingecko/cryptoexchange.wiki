@@ -6,6 +6,6 @@ Cryptoexchange is a rubygem to query market data from over 40+ cryptocurrency ex
 
 [Usage instruction](https://github.com/coingecko/cryptoexchange#usage)
 
-[Implementing a new Exchange]()
+[Implementing a new Exchange](https://github.com/coingecko/cryptoexchange/wiki/Implementing-a-New-Exchange)
 
 [Contributing Guide](https://github.com/coingecko/cryptoexchange/blob/master/CONTRIBUTING.md)
