@@ -25,3 +25,16 @@ Make sure the `base`, `target`, `volume`, and all attributes are assigned correc
 Given pair of BTC/USD, BTC is the `base`, USD is the `target`
 `volume` should always be in the `base` currency
 When in doubt, refer to our [existing implementations](https://github.com/coingecko/cryptoexchange/tree/master/lib/cryptoexchange/exchanges)
+
+## Some things to take note
+1. When implementing Ticker, make sure the `base`, `target`, and `volume` are assigned correctly.
+2. For example if a pair is BTC/USD, BTC is the `base` and USD is the `target`
+3. Another example, if a pair is DOGE/ETH, DOGE is the `base` and ETH is the `target`
+4. Some exchanges may not follow convention and get this mixed up
+5. `volume` is denominated in the base currency
+6. For example if a pair is BTC/USD, the `volume` should be in BTC
+7. We started using [https://github.com/vcr/vcr](VCR) to mock out the response in our specs, because our integration test have always been failing
+8. If you are implementing a new exchange API in your branch, chances are there is no VCR casette for the API response yet
+9. In this case calling `rspec spec/exchanges/<someexchange>` will hit the API for the first time and save the response in the `fixtures` directory
+10. Commit the VCR cassette, but do not override or include overrides of existing VCR casettes in your pull request unless there is a good reason to do so
+
