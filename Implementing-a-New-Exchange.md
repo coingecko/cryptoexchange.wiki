@@ -33,7 +33,7 @@ When in doubt, refer to our [existing implementations](https://github.com/coinge
 4. Some exchanges may not follow convention and get this mixed up
 5. `volume` is denominated in the base currency
 6. For example if a pair is BTC/USD, the `volume` should be in BTC
-7. We started using [https://github.com/vcr/vcr](VCR) to mock out the response in our specs, because our integration test have always been failing
+7. We started using [VCR](https://github.com/vcr/vcr) to mock out the response in our specs, because our integration test have always been failing to mock out the response in our specs, because our integration test have always been failing
 8. If you are implementing a new exchange API in your branch, chances are there is no VCR casette for the API response yet
 9. In this case calling `rspec spec/exchanges/<someexchange>` will hit the API for the first time and save the response in the `fixtures` directory
 10. Commit the VCR cassette, but do not override or include overrides of existing VCR casettes in your pull request unless there is a good reason to do so
