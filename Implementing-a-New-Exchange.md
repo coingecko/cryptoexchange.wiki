@@ -21,4 +21,7 @@ If the API supports a single API call that returns all trading pair tickers, fav
 Write specs. Create a directory under `spec/exchange/<exchange>`. Write a `market_spec.rb` to test the Market constants and an integration test `integration/market_spec.rb`. Test at least a method fetching pairs, tickers, orderbooks, and trades. All specs that makes HTTP call will have the response saved using [VCR](https://github.com/vcr/vcr). VCR mocks the API response such that the responses would be consistent and do not require us to hit the actual API. Commit the VCR cassettes as well alongside your changes.
 
 ## Step 8
-Make sure the `base`, `target`, `volume`, and all attributes are assigned correctly. It can get really confusing when exchanges are returning these data in a different manner. When in doubt, refer to our [existing implementations](https://github.com/coingecko/cryptoexchange/tree/master/lib/cryptoexchange/exchanges)
+Make sure the `base`, `target`, `volume`, and all attributes are assigned correctly. It can get really confusing when exchanges are returning these data in a different manner. 
+Given pair of BTC/USD, BTC is the `base`, USD is the `target`
+`volume` should always be in the `base` currency
+When in doubt, refer to our [existing implementations](https://github.com/coingecko/cryptoexchange/tree/master/lib/cryptoexchange/exchanges)
