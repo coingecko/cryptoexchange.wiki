@@ -37,4 +37,5 @@ When in doubt, refer to our [existing implementations](https://github.com/coinge
 8. If you are implementing a new exchange API in your branch, chances are there is no VCR casette for the API response yet
 9. In this case calling `rspec spec/exchanges/<someexchange>` will hit the API for the first time and save the response in the `fixtures` directory
 10. Commit the VCR cassette, but do not override or include overrides of existing VCR casettes in your pull request unless there is a good reason to do so
+11. If the Ticker, Orderbook, or Trades do not return a timestamp, assign `nil`
 
