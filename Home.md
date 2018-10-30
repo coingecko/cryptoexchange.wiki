@@ -6,7 +6,7 @@ Cryptoexchange is a rubygem to query market data over 200+ cryptocurrency exchan
 
 [Usage instruction](https://github.com/coingecko/cryptoexchange#usage)
 
-[Implementing a new Exchange (HTTP API)](https://github.com/coingecko/cryptoexchange/wiki/Implementing-a-New-Exchange)
+[Implementing a new Exchange (HTTP API)](https://github.com/coingecko/cryptoexchange/wiki/Implementing-a-New-Exchange-(HTTP-API))
 
 [Implementing a new Exchange (Websocket API)](https://github.com/coingecko/cryptoexchange/wiki/Implementing-a-New-Exchange-(Websocket-API))
 
