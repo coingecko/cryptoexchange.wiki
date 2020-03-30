@@ -3,7 +3,7 @@ When choosing an exchange to implement, it is important to understand the API re
 Find out what data attributes are returned, do they support Ticker, Orderbook, and Trades, is the base/target swapped, is the volume denominated in the base currency or target currency, is there a rate limit, etc.
 
 ## Step 2
-Create a directory with the <exchange> name under lib/cryptoexchange/exchanges
+Create a directory with the <exchange> name under lib/cryptoexchange/exchanges or use `rake add_exchange <exchange>` to create necessary files automatically
 
 ## Step 3
 Create a `market.rb` with the `NAME` of the exchange and `API_URL` which is the root api endpoint url
